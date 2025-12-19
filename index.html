@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Admission Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main-container">
+    <div class="header">
+        <h1>GOVERNMENT POLYTECHNIC COLLEGE</h1>
+        <p>Online Admission Portal 2025-26</p>
+    </div>
+
+    <form action="#">
+        <div class="form-section">
+            <h3>I. Personal Information</h3>
+            <div class="grid-row">
+                <div class="field">
+                    <label>1. Full Name (as per ID)</label>
+                    <input type="text" required>
+                </div>
+                <div class="field">
+                    <label>2. Date of Birth</label>
+                    <input type="date" required>
+                </div>
+                <div class="field">
+                    <label>3. Gender</label>
+                    <select>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="grid-row">
+                <div class="field">
+                    <label>4. Father's Name</label>
+                    <input type="text" required>
+                </div>
+                <div class="field">
+                    <label>5. Mother's Name</label>
+                    <input type="text" required>
+                </div>
+                <div class="field">
+                    <label>6. Blood Group</label>
+                    <input type="text" placeholder="e.g. O+">
+                </div>
+            </div>
+        </div>
+
+        <div class="form-section">
+            <h3>II. Contact & Identity</h3>
+            <div class="grid-row">
+                <div class="field">
+                    <label>7. Mobile Number</label>
+                    <input type="tel" required>
+                </div>
+                <div class="field">
+                    <label>8. Email Address</label>
+                    <input type="email" required>
+                </div>
+                <div class="field">
+                    <label>9. Aadhar/ID Number</label>
+                    <input type="text" required>
+                </div>
+            </div>
+            <div class="field full-width">
+                <label>10. Permanent Address</label>
+                <textarea rows="2"></textarea>
+            </div>
+        </div>
+
+        <div class="form-section">
+            <h3>III. Academic & Course Choice</h3>
+            <div class="grid-row">
+                <div class="field">
+                    <label>11. Previous School Name</label>
+                    <input type="text" required>
+                </div>
+                <div class="field">
+                    <label>12. Board of Education</label>
+                    <select>
+                        <option>State Board</option>
+                        <option>CBSE</option>
+                        <option>ICSE</option>
+                    </select>
+                </div>
+            </div>
+            <div class="grid-row">
+                <div class="field">
+                    <label>13. Percentage/CGPA</label>
+                    <input type="number" step="0.01">
+                </div>
+                <div class="field">
+                    <label>14. Preferred Department</label>
+                    <select>
+                        <option>Computer Science</option>
+                        <option>Mechanical Engineering</option>
+                        <option>Electrical Engineering</option>
+                        <option>Civil Engineering</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label>15. Category</label>
+                    <select>
+                        <option>General</option>
+                        <option>OBC</option>
+                        <option>SC/ST</option>
+                        <option>EWS</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <button type="submit" class="register-btn">Submit Application</button>
+    </form>
+</div>
+
+</body>
+</html>
